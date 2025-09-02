@@ -255,7 +255,7 @@ export default function AboutWe() {
           <div className="flex justify-center md:justify-end">
             <div className="w-full max-w-md">
               <img
-                src="founder.png"
+                src="founder.jpg"
                 alt="Cloudeation Technologies"
                 className="rounded-md w-full object-cover shadow-lg"
               />

@@ -4,24 +4,28 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const logos = [
   {
-    name: "SF LGBT Center",
-    url: "https://upload.wikimedia.org/wikipedia/en/thumb/b/b1/Tata_Consultancy_Services.svg/500px-Tata_Consultancy_Services.svg.png"
+    name: "UST Global",
+    url: "UST_(company)_Logo.svg.png"
   },
   {
-    name: "Amazon Conservation",
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Amazon_2024.svg/500px-Amazon_2024.svg.png"
+    name: "Elevance Health",
+    url: "Elevance_Health_logo.svg.png"
   },
   {
-    name: "Bronx Arts",
-    url: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Bronx_Museum_of_the_Arts_logo.png/375px-Bronx_Museum_of_the_Arts_logo.png"
+    name: "Triump Bank",
+    url: "Triumph-Bank.png"
   },
   {
-    name: "Ella Baker Center",
-    url: "https://upload.wikimedia.org/wikipedia/en/thumb/f/f6/Ella_Baker_Center_for_Human_Rights_%28logo%29.jpg/300px-Ella_Baker_Center_for_Human_Rights_%28logo%29.jpg"
+    name: "Sallie Mae",
+    url: "Sallie_Mae_logo.svg.png"
   },
   {
-    name: "Greenbelt Alliance",
-    url: "https://upload.wikimedia.org/wikipedia/en/thumb/d/d8/Capgemini_logo.svg/500px-Capgemini_logo.svg.png"
+    name: "Brenntag",
+    url: "Brenntag_Logo_2022.svg.png"
+  },
+  {
+    name: "Arrow Electronics",
+    url: "Arrow_Electronics_logo.svg.png"
   }
 ];
 

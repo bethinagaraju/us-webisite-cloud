@@ -29,7 +29,7 @@ function App() {
       <WhatWeDo />
       <HowWeWork />
       <WhoWeHelped />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <AboutWe />
       {/* <Approach />
       <Experts /> */}

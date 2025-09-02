@@ -131,36 +131,38 @@ export default function Header({
   setMobileMenuOpen,
 }: HeaderProps) {
   return (
-    <header className="bg-[#104569] fixed w-full top-0 z-50">
+    // #142249
+    // <header className="bg-white fixed w-full top-0 z-50">
+    <header className="bg-white sticky w-full top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Single Row Layout */}
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <div className="flex items-center">
-            <img className="h-12" src="/logo-1.png" alt="logo"/>
+            <img className="h-12" src="/NEWLOGO-300x87-removebg-preview.png" alt="logo"/>
           </div>
 
           {/* Nav + Mobile Toggle */}
           <div className="flex items-center space-x-6">
             <nav className="hidden md:flex space-x-8 font-bold">
-              <a href="#hero-section" className="text-blue-200">
+              <a href="#hero-section" className="text-[#111d3b]">
                 HOME
               </a>
               <a
                 href="#services-section"
-                className="text-white hover:text-green-200 transition-colors"
+                className="text-[#111d3b] hover:text-green-200 transition-colors"
               >
                 SERVICES
               </a>
               <a
                 href="#what-we-do-section"
-                className="text-white hover:text-green-200 transition-colors"
+                className="text-[#111d3b] hover:text-green-200 transition-colors"
               >
                 WHAT WE DO
               </a>
               <a
                 href="#contact"
-                className="text-white hover:text-green-200 transition-colors"
+                className="text-[#101a31] hover:text-green-200 transition-colors"
               >
                 CONTACT US
               </a>
@@ -171,7 +173,7 @@ export default function Header({
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="md:hidden p-2 rounded-md text-white hover:text-green-300 transition-colors"
             >
-              {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+              {mobileMenuOpen ? <X size={24} className="text-[#101a31]" /> : <Menu size={24} className="text-[#101a31]" />}
             </button>
           </div>
         </div>
@@ -180,24 +182,24 @@ export default function Header({
         {mobileMenuOpen && (
           <div className="md:hidden py-4 border-t border-blue-900">
             <div className="flex flex-col space-y-4">
-              <a href="#home" className="text-blue-200">
+              <a href="#home" className="text-[#101a31]">
                 HOME
               </a>
               <a
                 href="#howwework"
-                className="text-white hover:text-green-200 transition-colors"
+                className="text-[#101a31] hover:text-green-200 transition-colors"
               >
                 HOW WE WORK
               </a>
               <a
                 href="#whoweare"
-                className="text-white hover:text-green-200 transition-colors"
+                className="text-[#101a31] hover:text-green-200 transition-colors"
               >
                 WHO WE ARE
               </a>
               <a
                 href="#whohelped"
-                className="text-white hover:text-green-200 transition-colors"
+                className="text-[#101a31] hover:text-green-200 transition-colors"
               >
                 WHO WE’VE HELPED
               </a>
